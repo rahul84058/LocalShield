@@ -1,0 +1,91 @@
+/* Light theme variables for Redesigned Admin Dashboard (Extej Wallet Style) */
+:root {
+  --font-title: 'Inter', 'SF Pro Display', sans-serif;
+  --font-body: 'Inter', 'SF Pro Text', sans-serif;
+  --font-mono: 'SF Mono', monospace;
+
+  /* App Background: A very light, soft blue/gray */
+  --bg-main: #F4F7FE;
+  /* Instead of an image, we use a subtle geometric-like radial gradient pattern */
+  --body-background: radial-gradient(circle at 15% 50%, rgba(67, 24, 255, 0.03), transparent 25%), 
+                     radial-gradient(circle at 85% 30%, rgba(67, 24, 255, 0.04), transparent 25%);
+  --login-background: none;
+
+  /* Surfaces */
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #F8F9FA;
+  --main-content-bg: transparent;
+  
+  /* Sidebar */
+  --sidebar-bg: #FFFFFF;
+  --sidebar-border: transparent;
+  --sidebar-shadow: 14px 17px 40px 4px rgba(112, 144, 176, 0.08);
+  
+  /* Topbar */
+  --topbar-bg: transparent; /* Topbar blends with bg-main */
+  --topbar-border: transparent;
+  --topbar-shadow: none;
+  
+  /* Panels/Cards */
+  --panel-bg: #FFFFFF;
+  --panel-shadow: 0px 18px 40px rgba(112, 144, 176, 0.12);
+  --panel-border: transparent;
+
+  /* Buttons */
+  --btn-secondary-bg: #F4F7FE;
+  --btn-secondary-border: transparent;
+  --btn-secondary-hover: #E2E8F0;
+
+  /* Inputs */
+  --input-bg: #F4F7FE;
+  --input-border: transparent;
+  --input-focus-bg: #FFFFFF;
+
+  /* Tables */
+  --table-bg: #FFFFFF;
+  --table-header-bg: #FFFFFF;
+  --table-row-even-bg: #FFFFFF;
+  --table-row-hover-bg: #F4F7FE;
+
+  --sos-bg: rgba(226, 232, 240, 0.5);
+  --sos-border: #CBD5E1;
+
+  /* Nav Items */
+  --nav-item-hover-bg: #F4F7FE;
+  --nav-item-active-bg: #4318FF;
+
+  /* Brand Colors */
+  --color-primary: #4318FF;
+  --color-primary-light: rgba(67, 24, 255, 0.1);
+  --color-gradient-start: #868CFF;
+  --color-gradient-end: #4318FF;
+
+  /* Text Colors */
+  --color-text-title: #2B3674;
+  --color-text-strong: #2B3674;
+  --color-text-body: #A3AED0;
+  --color-text-secondary: #A3AED0;
+  --color-text-muted: #CBD5E0;
+  
+  /* Sidebar Specific Text Colors */
+  --sidebar-text-title: #A3AED0;
+  --sidebar-text-secondary: #A3AED0;
+  --sidebar-text-muted: #A3AED0;
+  /* When active, it becomes white on blue */
+  --sidebar-text-active: #FFFFFF;
+
+  /* Semantic Colors */
+  --color-success: #05CD99;
+  --color-success-bg: rgba(5, 205, 153, 0.1);
+  --color-warning: #FFCE20;
+  --color-warning-bg: rgba(255, 206, 32, 0.1);
+  --color-danger: #EE5D50;
+  --color-danger-bg: rgba(238, 93, 80, 0.1);
+  --color-info: #3965FF;
+  --color-info-bg: rgba(57, 101, 255, 0.1);
+
+  --border-glass: #E2E8F0;
+  --border-focus: #4318FF;
+  --shadow-card: 0px 18px 40px rgba(112, 144, 176, 0.12);
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}

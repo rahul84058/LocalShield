@@ -1,0 +1,75 @@
+/* Dark theme variables for Redesigned Admin Dashboard (Extej Wallet Style) */
+:root[data-theme='dark'] {
+  --bg-main: #0B1437;
+  --body-background: radial-gradient(circle at 15% 50%, rgba(117, 81, 255, 0.05), transparent 25%), 
+                     radial-gradient(circle at 85% 30%, rgba(117, 81, 255, 0.08), transparent 25%);
+  --login-background: none;
+
+  --main-content-bg: transparent;
+  --panel-bg: #111C44;
+  --bg-card: #111C44;
+  --bg-card-hover: #1A2758;
+  --card-border: transparent;
+  --card-shadow: 0px 18px 40px rgba(0, 0, 0, 0.2);
+
+  --sidebar-bg: #111C44;
+  --sidebar-border: transparent;
+  --sidebar-shadow: 14px 17px 40px 4px rgba(0, 0, 0, 0.3);
+  
+  --topbar-bg: transparent;
+  --topbar-border: transparent;
+  --topbar-shadow: none;
+  --topbar-text: #FFFFFF;
+
+  --panel-border: transparent;
+  --panel-shadow: 0px 18px 40px rgba(0, 0, 0, 0.25);
+
+  --btn-secondary-bg: #1B254B;
+  --btn-secondary-border: transparent;
+  --btn-secondary-hover: #212C59;
+
+  --input-bg: #0B1437;
+  --input-border: transparent;
+  --input-focus-bg: #111C44;
+
+  --table-bg: #111C44;
+  --table-header-bg: #111C44;
+  --table-row-even-bg: #111C44;
+  --table-row-hover-bg: #1B254B;
+
+  --sos-bg: rgba(238, 93, 80, 0.1);
+  --sos-border: rgba(238, 93, 80, 0.4);
+
+  --nav-item-hover-bg: #1B254B;
+  --nav-item-active-bg: #7551FF;
+
+  --color-primary: #7551FF;
+  --color-primary-light: rgba(117, 81, 255, 0.1);
+  --color-gradient-start: #868CFF;
+  --color-gradient-end: #7551FF;
+
+  --color-text-title: #FFFFFF;
+  --color-text-strong: #FFFFFF;
+  --color-text-body: #A3AED0;
+  --color-text-secondary: #A3AED0;
+  --color-text-muted: #8F9BBA;
+  
+  --sidebar-text-title: #A3AED0;
+  --sidebar-text-secondary: #A3AED0;
+  --sidebar-text-muted: #8F9BBA;
+  --sidebar-text-active: #FFFFFF;
+
+  --color-success: #05CD99;
+  --color-success-bg: rgba(5, 205, 153, 0.15);
+  --color-warning: #FFCE20;
+  --color-warning-bg: rgba(255, 206, 32, 0.15);
+  --color-danger: #EE5D50;
+  --color-danger-bg: rgba(238, 93, 80, 0.15);
+  --color-info: #3965FF;
+  --color-info-bg: rgba(57, 101, 255, 0.15);
+
+  --border-glass: rgba(255, 255, 255, 0.05);
+  --border-focus: #7551FF;
+  --shadow-card: 0px 18px 40px rgba(0, 0, 0, 0.2);
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
