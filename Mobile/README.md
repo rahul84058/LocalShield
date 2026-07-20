@@ -1,56 +1,59 @@
-# Welcome to your Expo app 👋
+# 📱 Local Shield - Mobile Application
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+The Mobile Application is the front-line interface for Local Shield residents and active authorities on patrol. Built with React Native and Expo, it provides immediate access to emergency services, community interaction, and real-time location awareness.
 
-## Get started
+## 🛠️ Technology Stack
+- **Framework**: React Native
+- **Toolchain**: Expo
+- **Routing**: Expo Router (File-based routing)
+- **Styling**: React Native StyleSheet with custom premium theming
+- **Real-Time Engine**: Socket.io-client
+- **Maps**: react-native-maps
+- **Icons**: Lucide React Native / Expo Vector Icons
 
-1. Install dependencies
+## ✨ Core Features
 
-   ```bash
-   npm install
-   ```
+### 🚨 Instant SOS Trigger
+The most critical feature of the app. A prominent SOS button allows residents to instantly broadcast their exact GPS coordinates to all verified authorities within their geofenced area. The app maintains a persistent WebSocket connection to ensure sub-second delivery.
 
-2. Start the app
+### 📍 Live Geofencing & Mapping
+Utilizes the device's native location services to display the user on an interactive map, overlaying the active neighborhood geofences so residents know exactly what community zone they are currently in.
 
-   ```bash
-   npx expo start
-   ```
+### 🛡️ Authority Verification Flow
+Residents who wish to become verified authorities (e.g., Neighborhood Watch, EMTs) can use the app to securely upload pictures of their official ID documents. These are sent directly to the Web Dashboard for Administrator review.
 
-In the output, you'll find options to open the app in a
+### 💬 Community Feed
+A hyper-local social feed where residents can post updates, report suspicious activity, and communicate with their neighbors.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📱 App Architecture & Screens
+Using Expo Router, the application is divided into seamless, tab-based navigation:
+- `/app/(tabs)/index` - The Home Screen (SOS Button & Map)
+- `/app/(tabs)/feed` - Community Discussion Board
+- `/app/(tabs)/profile` - User Settings & Verification Status
+- `/app/_layout` - Global providers (Authentication, Socket.io, Theme)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## ⚙️ Setup & Development
 
-## Get a fresh project
+### Prerequisites
+- Node.js installed on your machine.
+- Expo Go app installed on your physical iOS or Android device (optional, but recommended for testing native features like Location).
+- The Backend API must be running to handle authentication and sockets.
 
-When you're ready, run:
-
+### Installation
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Running Locally
+```bash
+npx expo start
+```
+From the Expo CLI menu, you can:
+- Press `i` to launch the app on an iOS Simulator.
+- Press `a` to launch the app on an Android Emulator.
+- Scan the QR code with your phone's camera (iOS) or the Expo Go app (Android) to test on a physical device.
 
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### Permissions Required
+The application requires the following native permissions to function correctly:
+- **Location**: To broadcast coordinates during an SOS alert.
+- **Camera/Photo Library**: To upload documents during the Authority Verification process.
